@@ -1,54 +1,56 @@
-<!-- ==================== HEADER BANNER ==================== -->
+<!-- ==================== HERO SECTION ==================== -->
 <div align="center">
 
-<!-- يمكنك استبدال هذا الرابط بصورتك الخاصة مثل: ./banner.png -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:113835,100:30ADA2&height=200&section=header&text=Ismail%20AbuShnanb&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Mobile%20App%20Architect%20%7C%20Problem%20Solver&descAlignY=62&descSize=16" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e14,45:0d2426,100:30ADA2&height=210&section=header&text=Ismail%20AbuShnanb&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Engineer%20%7C%20Mobile%20Architecture%20%7C%20Offline-First%20Apps&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="Ismail AbuShnanb" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1000&color=30ADA2&center=true&vCenter=true&width=600&lines=Building+Scalable+Flutter+%26+Dart+Applications;Clean+Architecture+%7C+BLoC+%7C+Cubit;Supabase+%7C+Firebase+%7C+REST+APIs;Local+Caching+%26+Real-Time+Systems;Exploring+Flutter+%2B+AI+Integration" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=30ADA2&center=true&vCenter=true&width=640&lines=Engineering+Scalable+Flutter+%26+Dart+Systems;Clean+Architecture+%E2%80%A2+BLoC+%2F+Cubit+%E2%80%A2+GetIt;Offline-First+SQLite+Caching+%26+Supabase+Realtime;Turning+Complex+Ideas+Into+Clean+User+Experiences;Exploring+AI-Powered+Mobile+Applications" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=ismailr11104-max&label=PROFILE+VIEWS&color=30ADA2&style=for-the-badge&labelColor=0d1117" alt="Profile Views" />
+  <a href="mailto:ismail.r.abushnanb@gmail.com">
+    <img src="https://img.shields.io/badge/STATUS-OPEN_TO_COLLABORATE-30ADA2?style=for-the-badge&labelColor=0d1117" alt="Status" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ismailr11104-max&label=VIEWS&color=30ADA2&style=for-the-badge&labelColor=0d1117" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/ismailr11104-max?label=FOLLOWERS&style=for-the-badge&color=30ADA2&labelColor=0d1117" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/ismailr11104-max?label=TOTAL+STARS&style=for-the-badge&color=30ADA2&labelColor=0d1117" alt="Total Stars" />
+  <img src="https://img.shields.io/github/stars/ismailr11104-max?label=STARS&style=for-the-badge&color=30ADA2&labelColor=0d1117" alt="Stars" />
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
-
-<p align="center">
-  I'm a passionate <b>Flutter Developer</b> focused on engineering modern, scalable, and high-performance mobile applications.<br/>
-  I love turning complex ideas into clean, maintainable, real-world software using <b>Clean Architecture</b>, <b>BLoC/Cubit</b>, and robust backend integrations.
-</p>
+## ⚡ About & Engineering Mindset
 
 <div align="center">
   <table>
     <tr>
-      <th align="center" width="250">🎯 Currently Focused On</th>
-      <th align="center" width="250">🛠️ Actively Building</th>
-      <th align="center" width="250">🚀 Exploring Next</th>
-    </tr>
-    <tr>
-      <td align="center">
-        Flutter & Dart Engineering<br/>
-        Clean Architecture<br/>
-        Offline-First Caching
+      <td width="55%" valign="top">
+        <p>
+          Hi, I'm <b>Ismail AbuShnanb</b> — a <b>Flutter Developer</b> obsessed with building mobile applications that are fast, maintainable, and genuinely pleasant to use.
+        </p>
+        <p>
+          I don't just write UI screens; I focus on <b>solid architecture</b>, predictable state management, <b>local-first caching strategies</b>, and resilient error handling so apps perform smoothly even under unstable networks.
+        </p>
+        <p>
+          <b>Core Principles:</b><br/>
+          &nbsp;• Clean Architecture & separation of concerns<br/>
+          &nbsp;• Stale-While-Revalidate caching & request deduplication<br/>
+          &nbsp;• Predictable state flows with BLoC / Cubit<br/>
+          &nbsp;• Readable, modular, production-ready Dart code
+        </p>
       </td>
-      <td align="center">
-        Healthcare & E-Commerce Apps<br/>
-        Real-Time Chat Systems<br/>
-        REST API & Supabase Backends
-      </td>
-      <td align="center">
-        Flutter + AI Integration<br/>
-        Advanced Testing<br/>
-        System Design & Scaling
+      <td width="45%" valign="middle" align="center">
+        <b>🎯 Current Focus</b><br/>
+        <code>Flutter • Supabase • SQLite</code><br/><br/>
+        <b>🏗️ Architecture</b><br/>
+        <code>Clean Arch • BLoC • DI (GetIt)</code><br/><br/>
+        <b>🚀 Exploring</b><br/>
+        <code>Flutter + AI • System Design</code><br/><br/>
+        <b>📫 Direct Contact</b><br/>
+        <a href="mailto:ismail.r.abushnanb@gmail.com">ismail.r.abushnanb@gmail.com</a>
       </td>
     </tr>
   </table>
@@ -56,31 +58,51 @@
 
 ---
 
-## 💻 Tech Stack & Architecture
+## 🛠️ Tech Stack & Tooling
 
 <div align="center">
-
-**Languages & Frameworks**  
-<img src="https://skillicons.dev/icons?i=dart,flutter" alt="Dart & Flutter" />
-
-<br/>
-
-**State Management & Architecture**  
-<img src="https://img.shields.io/badge/BLoC-0d1117?style=for-the-badge&logo=flutter&logoColor=30ADA2" />
-<img src="https://img.shields.io/badge/Cubit-0d1117?style=for-the-badge&logo=flutter&logoColor=30ADA2" />
-<img src="https://img.shields.io/badge/Clean_Architecture-0d1117?style=for-the-badge&logo=buffer&logoColor=30ADA2" />
-<img src="https://img.shields.io/badge/Dependency_Injection_(GetIt)-0d1117?style=for-the-badge&logo=databricks&logoColor=30ADA2" />
-
-<br/>
-
-**Backend, Cloud & Local Databases**  
-<img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,sqlite" alt="Databases & Backend" />
-
-<br/>
-
-**Tools & Development Environment**  
-<img src="https://skillicons.dev/icons?i=vscode,androidstudio,figma,git,github,postman" alt="Tools" />
-
+  <table>
+    <tr>
+      <th align="center" width="180">Category</th>
+      <th align="center" width="520">Technologies</th>
+    </tr>
+    <tr>
+      <td align="center"><b>Mobile & Core</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/Dart-0d1117?style=for-the-badge&logo=dart&logoColor=30ADA2" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Architecture & State</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/BLoC_%2F_Cubit-0d1117?style=for-the-badge&logo=flutter&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/Clean_Architecture-0d1117?style=for-the-badge&logo=buffer&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/GetIt_(DI)-0d1117?style=for-the-badge&logo=dart&logoColor=30ADA2" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Backend & Storage</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/REST_APIs-0d1117?style=for-the-badge&logo=fastapi&logoColor=30ADA2" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Tools & Workflow</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/Android_Studio-0d1117?style=for-the-badge&logo=androidstudio&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=30ADA2" />
+        <img src="https://img.shields.io/badge/Postman-0d1117?style=for-the-badge&logo=postman&logoColor=30ADA2" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
@@ -90,31 +112,51 @@
 <div align="center">
   <table>
     <tr>
-      <th align="center" width="50%">🛍️ BootX App</th>
-      <th align="center" width="50%">🏥 Medical App</th>
-    </tr>
-    <tr>
-      <td align="center">
-        A modern E-commerce mobile application engineered with a clean, scalable codebase and smooth user experience.<br/><br/>
-        <b>Highlights:</b> REST API integration, state management, product browsing, cart & order flow.<br/><br/>
-        <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=30ADA2" />
-        <img src="https://img.shields.io/badge/BLoC-0d1117?style=flat-square&logo=dart&logoColor=30ADA2" />
-        <img src="https://img.shields.io/badge/Clean_Architecture-0d1117?style=flat-square&logoColor=30ADA2" />
-        <br/><br/>
-        <a href="https://github.com/ismailr11104-max/bootX-app-store">
-          <img src="https://img.shields.io/badge/VIEW%20ON%20GITHUB-30ADA2?style=for-the-badge&logo=github&logoColor=0d1117" alt="BootX Repo" />
-        </a>
+      <td width="50%" valign="top">
+        <h3 align="center">🏥 Medical App</h3>
+        <p align="center"><i>Full-Featured Healthcare Platform</i></p>
+        <p>
+          End-to-end mobile application connecting patients and doctors with instant booking and real-time messaging.
+        </p>
+        <p>
+          • <b>Realtime Chat:</b> Supabase streams + instant local caching<br/>
+          • <b>Booking System:</b> Dynamic slot validation & appointment management<br/>
+          • <b>Performance:</b> Stale-While-Revalidate + SQLite cache layer<br/>
+          • <b>Security:</b> Supabase Auth & session handling
+        </p>
+        <p align="center">
+          <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=30ADA2" />
+          <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=30ADA2" />
+          <img src="https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=30ADA2" />
+        </p>
+        <p align="center">
+          <a href="https://github.com/ismailr11104-max">
+            <img src="https://img.shields.io/badge/IN_DEVELOPMENT-0d1117?style=for-the-badge&logo=github&logoColor=30ADA2" alt="Medical App" />
+          </a>
+        </p>
       </td>
-      <td align="center">
-        A full-featured healthcare mobile application connecting patients with doctors seamlessly.<br/><br/>
-        <b>Highlights:</b> Auth, user profiles, doctor discovery, appointment booking, real-time chat & local SQLite caching.<br/><br/>
-        <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=30ADA2" />
-        <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=30ADA2" />
-        <img src="https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=30ADA2" />
-        <br/><br/>
-        <a href="https://github.com/ismailr11104-max">
-          <img src="https://img.shields.io/badge/COMING%20SOON-0d1117?style=for-the-badge&logo=github&logoColor=30ADA2" alt="Medical App" />
-        </a>
+      <td width="50%" valign="top">
+        <h3 align="center">🛍️ BootX App</h3>
+        <p align="center"><i>Modern E-Commerce Mobile App</i></p>
+        <p>
+          Scalable shopping experience engineered with modular features, smooth navigation, and clean data flow.
+        </p>
+        <p>
+          • <b>Architecture:</b> Strict Clean Architecture (Data / Domain / UI)<br/>
+          • <b>State Management:</b> Predictable flows via BLoC / Cubit<br/>
+          • <b>Networking:</b> Structured REST API integration & error mapping<br/>
+          • <b>UI/UX:</b> Responsive, polished e-commerce interfaces
+        </p>
+        <p align="center">
+          <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=30ADA2" />
+          <img src="https://img.shields.io/badge/BLoC-0d1117?style=flat-square&logo=dart&logoColor=30ADA2" />
+          <img src="https://img.shields.io/badge/REST_API-0d1117?style=flat-square&logoColor=30ADA2" />
+        </p>
+        <p align="center">
+          <a href="https://github.com/ismailr11104-max/bootX-app-store">
+            <img src="https://img.shields.io/badge/VIEW_REPOSITORY-30ADA2?style=for-the-badge&logo=github&logoColor=0d1117" alt="BootX Repository" />
+          </a>
+        </p>
       </td>
     </tr>
   </table>
@@ -125,86 +167,43 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ismailr11104-max&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=30ADA2&icon_color=30ADA2&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ismailr11104-max&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=30ADA2&icon_color=30ADA2&text_color=c9d1d9&ring_color=30ADA2" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismailr11104-max&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=30ADA2&text_color=c9d1d9" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ismailr11104-max&theme=dark&hide_border=true&background=0d1117&stroke=30ADA2&ring=30ADA2&fire=30ADA2&currStreakLabel=30ADA2" alt="GitHub Streak" />
+  <img width="62%" src="https://github-readme-streak-stats.herokuapp.com/?user=ismailr11104-max&theme=dark&hide_border=true&background=0d1117&stroke=1f2937&ring=30ADA2&fire=30ADA2&currStreakNum=ffffff&currStreakLabel=30ADA2&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismailr11104-max&theme=github_dark" alt="Contribution Summary" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismailr11104-max&theme=github_dark" alt="Contribution Summary" />
 </div>
 
 ---
 
-## 🔨 What I Build
-
-<div align="center">
-  <table>
-    <tr>
-      <th align="center" width="250">📱 Mobile Applications</th>
-      <th align="center" width="250">🏗️ Software Architecture</th>
-      <th align="center" width="250">🤖 Emerging Tech</th>
-    </tr>
-    <tr>
-      <td align="center">Healthcare Platforms</td>
-      <td align="center">Clean Architecture</td>
-      <td align="center">Flutter + AI Features</td>
-    </tr>
-    <tr>
-      <td align="center">E-Commerce Solutions</td>
-      <td align="center">BLoC & Cubit State</td>
-      <td align="center">Real-Time Messaging</td>
-    </tr>
-    <tr>
-      <td align="center">REST API Integrations</td>
-      <td align="center">Dependency Injection</td>
-      <td align="center">Local Caching Strategies</td>
-    </tr>
-    <tr>
-      <td align="center">Responsive UI / UX</td>
-      <td align="center">Error Handling & Testing</td>
-      <td align="center">Modern Animations</td>
-    </tr>
-  </table>
-</div>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-  <a href="https://github.com/ismailr11104-max">
-    <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=30ADA2" alt="GitHub" />
-  </a>
-  <a href="mailto:ismail.r.abushnanb@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=30ADA2" alt="Email" />
-  </a>
-  <!-- أضف رابط LinkedIn الخاص بك لاحقاً بإزالة علامات التعليق -->
-  <!--
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=30ADA2" alt="LinkedIn" />
-  </a>
-  -->
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Daily Dev Quote" />
-</div>
-
-<!-- ==================== FOOTER WAVE ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30ADA2,50:113835,100:0d1117&height=110&section=footer" width="100%" alt="Footer Wave" />
+## 📬 Let's Connect
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+<p>Have a project idea, want to collaborate, or just want to talk Flutter & architecture?</p>
+
+<a href="https://github.com/ismailr11104-max">
+  <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=30ADA2" alt="GitHub" />
+</a>
+&nbsp;
+<a href="mailto:ismail.r.abushnanb@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-30ADA2?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email" />
+</a>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer Quote" />
 
 </div>
+
+<!-- ==================== FOOTER ==================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30ADA2,55:0d2426,100:0a0e14&height=110&section=footer" width="100%" alt="Footer Wave" />
