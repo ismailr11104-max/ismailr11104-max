@@ -1,4 +1,3 @@
- 
 <!-- Header -->
 
 <div align="center">
@@ -38,9 +37,20 @@
 I'm a Flutter Developer passionate about building modern, scalable, and user-friendly mobile applications. I enjoy turning ideas into real-world solutions using clean architecture, modern development practices, and backend integration.
 </p>
 
-| <div align="center">🎯 Focused On</div> | <div align="center">🛠️ Building</div> | <div align="center">🚀 Interested In</div> |
-| :---: | :---: | :---: |
-| Flutter Development<br/>Clean Architecture | Mobile Applications<br/>REST API Integration | Flutter + AI<br/>Software Architecture |
+<div align="center">
+  <table>
+    <tr>
+      <th align="center">🎯 Focused On</th>
+      <th align="center">🛠️ Building</th>
+      <th align="center">🚀 Interested In</th>
+    </tr>
+    <tr>
+      <td align="center">Flutter Development<br/>Clean Architecture</td>
+      <td align="center">Mobile Applications<br/>REST API Integration</td>
+      <td align="center">Flutter + AI<br/>Software Architecture</td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -80,6 +90,14 @@ I'm a Flutter Developer passionate about building modern, scalable, and user-fri
 
 </div>
 
+<br/>
+
+## 📈 Contribution Graph
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ismailr11104-max&bg_color=0d1117&color=30ADA2&line=30ADA2&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
+</div>
+
 ---
 
 ## 🚀 Featured Projects
@@ -114,12 +132,35 @@ Features include authentication, user profiles, doctor discovery, appointment bo
 
 ## 🔨 What I Build
 
-| 📱 Mobile Applications | 🏗️ Software Architecture | 🤖 Emerging Technologies |
-| :---: | :---: | :---: |
-| REST API Integration | Clean Architecture | Flutter + AI |
-| Healthcare Applications | BLoC & Cubit | Real-time Applications |
-| E-commerce Applications | Testing & Error Handling | UI/UX Design |
-| Responsive Interfaces | Dependency Injection | AI Integration |
+<div align="center">
+  <table>
+    <tr>
+      <th align="center">📱 Mobile Applications</th>
+      <th align="center">🏗️ Software Architecture</th>
+      <th align="center">🤖 Emerging Technologies</th>
+    </tr>
+    <tr>
+      <td align="center">REST API Integration</td>
+      <td align="center">Clean Architecture</td>
+      <td align="center">Flutter + AI</td>
+    </tr>
+    <tr>
+      <td align="center">Healthcare Applications</td>
+      <td align="center">BLoC & Cubit</td>
+      <td align="center">Real-time Applications</td>
+    </tr>
+    <tr>
+      <td align="center">E-commerce Applications</td>
+      <td align="center">Testing & Error Handling</td>
+      <td align="center">UI/UX Design</td>
+    </tr>
+    <tr>
+      <td align="center">Responsive Interfaces</td>
+      <td align="center">Dependency Injection</td>
+      <td align="center">AI Integration</td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -144,4 +185,3 @@ Features include authentication, user profiles, doctor discovery, appointment bo
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
 
 </div>
-
