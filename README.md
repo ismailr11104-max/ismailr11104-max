@@ -1,134 +1,107 @@
-&#x20;\<div align="center">
+ <!-- Header -->
+<div align="center">
 
-# Hi, I'm Ismail 👋
+# Ismail AbuShnanb
+### Flutter Developer | Mobile App Developer | Problem Solver
 
-### Flutter Developer | UI/UX Enthusiast | AI Explorer
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Flutter+%26+Dart+Developer;Building+Real+World+Applications;Clean+Architecture+%26+BLoC;UI%2FUX+Design+Enthusiast;Exploring+Flutter+%2B+AI" alt="Typing SVG" />
+</a>
 
-I build clean, scalable, and user-friendly mobile applications with Flutter.
+<br/><br/>
 
-\<a href="[https://readme-typing-svg.herokuapp.com](https://readme-typing-svg.herokuapp.com)">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=30ADA2&center=true&vCenter=true&width=500&lines=Flutter+Developer;Building+Real-World+Applications;Clean+Architecture+%26+BLoC;Exploring+Flutter+%2B+AI;Always+Learning+%26+Improving](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&pause=1000\&color=30ADA2\&center=true\&vCenter=true\&width=500\&lines=Flutter+Developer;Building+Real-World+Applications;Clean+Architecture+%26+BLoC;Exploring+Flutter+%2B+AI;Always+Learning+%26+Improving)" alt="Typing SVG" />
-\</a>
+<img src="https://komarev.com/ghpvc/?username=ismailr11104-max&label=PROFILE+VIEWS&color=444444&style=flat-square" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/ismailr11104-max?label=FOLLOWERS&style=flat-square&color=444444&labelColor=0d1117" alt="Followers" />
+<img src="https://img.shields.io/github/stars/ismailr11104-max?label=STARS&style=flat-square&color=444444&labelColor=0d1117" alt="Stars" />
 
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=ismailr11104-max&label=PROFILE+VIEWS&color=199A8E&style=flat-square](https://komarev.com/ghpvc/?username=ismailr11104-max\&label=PROFILE+VIEWS\&color=199A8E\&style=flat-square)" />
-\<img src="[https://img.shields.io/github/followers/ismailr11104-max?label=FOLLOWERS&style=flat-square&color=199A8E](https://img.shields.io/github/followers/ismailr11104-max?label=FOLLOWERS\&style=flat-square\&color=199A8E)" />
-
-\</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Flutter Developer passionate about building practical mobile applications and creating clean, maintainable code.
-
-- 📱 Focused on **Flutter & Dart** development.
-- 🏗️ Interested in **Clean Architecture** and scalable application design.
-- 🔄 Working with **BLoC & Cubit** for state management.
-- 🔌 Experienced in REST APIs, Dio, and Supabase integration.
-- 🧪 Interested in writing unit and widget tests.
-- 🎨 Passionate about UI/UX Design and Figma.
-- 🤖 Exploring the integration of **AI with Flutter**.
-- 🌱 Always learning and improving my development skills.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👋 About Me
 
-\<div align="center">
+<p align="center">
+  I'm a Flutter Developer passionate about building modern, scalable, and user-friendly mobile applications. I enjoy turning ideas into real-world solutions using clean architecture and modern development practices.
+</p>
 
-### Mobile Development
-
-\<img src="[https://skillicons.dev/icons?i=flutter,dart](https://skillicons.dev/icons?i=flutter,dart)" />
-
-### Architecture & State Management
-
-\<img src="[https://img.shields.io/badge/Clean%20Architecture-199A8E?style=for-the-badge](https://img.shields.io/badge/Clean%20Architecture-199A8E?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/BLoC%20%2F%20Cubit-199A8E?style=for-the-badge](https://img.shields.io/badge/BLoC%20%2F%20Cubit-199A8E?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/GetIt-199A8E?style=for-the-badge](https://img.shields.io/badge/GetIt-199A8E?style=for-the-badge)" />
-
-### Backend & Database
-
-\<img src="[https://skillicons.dev/icons?i=firebase,supabase,sqlite,postgres](https://skillicons.dev/icons?i=firebase,supabase,sqlite,postgres)" />
-
-### Development Tools
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma)" />
-
-### Other Technologies
-
-\<img src="[https://skillicons.dev/icons?i=postman](https://skillicons.dev/icons?i=postman)" />
-
-\</div>
+| <div align="center">🎯 Focused On</div> | <div align="center">🛠️ Building</div> | <div align="center">🚀 Interested In</div> |
+| :---: | :---: | :---: |
+| Flutter Development<br>Clean Architecture | Mobile Applications<br>REST API Integration | Flutter + AI<br>Software Architecture |
 
 ---
 
-## 🚀 Featured Projects
+## 💻 Tech Stack
 
-### 🛍️ BootX App
+<div align="center">
 
-A modern e-commerce mobile application built with Flutter.
+**Languages & Frameworks**  
+<img src="https://skillicons.dev/icons?i=dart,flutter" />
 
-- Clean Architecture.
-- BLoC state management.
-- REST API integration using Dio.
-- Product browsing, search, and favorites.
-- Error handling and testing.
+**State Management & Architecture**  
+<img src="https://skillicons.dev/icons?i=dart" />
 
-[View Repository](https://github.com/ismailr11104-max/bootX-app-store)
+**Backend & Databases**  
+<img src="https://skillicons.dev/icons?i=supabase,firebase,sqlite,postgres" />
 
-### 🏥 Medical App
+**Tools & Environment**  
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio,figma,git,github,postman" />
 
-A healthcare mobile application focused on connecting patients with doctors.
-
-- Supabase backend integration.
-- Authentication and user profiles.
-- Doctor discovery and appointment booking.
-- Real-time chat functionality.
-- Local data caching.
-- Clean Architecture and Cubit.
+</div>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
-
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=ismailr11104-max&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ismailr11104-max\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ismailr11104-max&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ismailr11104-max\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=ismailr11104-max&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ismailr11104-max\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ismailr11104-max&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismailr11104-max&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" />
+</div>
 
 ---
 
-## 🎯 My Current Goals
+## 🚀 Featured Projects
 
-- 🚀 Becoming a professional Flutter Developer.
-- 🏗️ Improving software architecture and code quality.
-- 🧪 Strengthening testing and debugging skills.
-- 🤖 Learning how to integrate AI into mobile applications.
-- 💼 Contributing to real-world projects and collaborating with developers.
+<div align="center">
+
+### 🛍️ BootX App
+
+<a href="https://github.com/ismailr11104-max/bootX-app-store">
+  <img src="https://img.shields.io/badge/BOOTX%20APP-VIEW%20ON%20GITHUB-444444?style=for-the-badge&logo=github&labelColor=0d1117" />
+</a>
+
+<br/><br/>
+
+### 🏥 Medical App
+
+<p>Healthcare Mobile Application | Flutter & Supabase</p>
+
+</div>
 
 ---
 
-## 📫 Let's Connect
+## 🔨 What I Build
 
-\<div align="center">
+| 📱 Mobile Applications | 🏗️ Software Architecture | 🤖 Emerging Technologies |
+| :---: | :---: | :---: |
+| REST API Integration | Clean Architecture | Flutter + AI |
+| Healthcare Applications | BLoC & Cubit | Real-time Applications |
+| E-commerce Applications | Testing & Error Handling | UI/UX Design |
 
-\<a href="[https://github.com/ismailr11104-max](https://github.com/ismailr11104-max)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+---
 
-\<a href="mailto\:ismail.r.abushnanb\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+## 📬 Connect With Me
 
-\</div>
+<div align="center">
+  <a href="https://github.com/ismailr11104-max">
+    <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:ismail.r.abushnanb@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</div>
 
-\<div align="center">
+<br/>
 
-### "Building today, learning every day, improving tomorrow." 🚀
-
-\</div>
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+</div>
