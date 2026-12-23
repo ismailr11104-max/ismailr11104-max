@@ -95,7 +95,7 @@ I'm a Flutter Developer passionate about building modern, scalable, and user-fri
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ismailr11104-max&bg_color=0d1117&color=30ADA2&line=30ADA2&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismailr11104-max&theme=github_dark" alt="Contribution Graph" />
 </div>
 
 ---
@@ -155,33 +155,4 @@ Features include authentication, user profiles, doctor discovery, appointment bo
       <td align="center">UI/UX Design</td>
     </tr>
     <tr>
-      <td align="center">Responsive Interfaces</td>
-      <td align="center">Dependency Injection</td>
-      <td align="center">AI Integration</td>
-    </tr>
-  </table>
-</div>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/ismailr11104-max">
-  <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="mailto:ismail.r.abushnanb@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-
-</div>
+      <td align="center
