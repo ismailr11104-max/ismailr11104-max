@@ -20,18 +20,6 @@
 
 ---
 
-<!-- 3D Flutter Animation -->
-
-<div align="center">
-
-  <!-- Replace the URL below with your animated GIF URL -->
-  <img src="YOUR_ANIMATED_GIF_URL" width="85%" alt="3D Flutter Development Animation" />
-
-</div>
-
----
----
-
 ## 👋 About Me
 
 <p align="center">
@@ -156,4 +144,33 @@ Features include authentication, user profiles, doctor discovery, appointment bo
       <td align="center">UI/UX Design</td>
     </tr>
     <tr>
-      <td align="center
+      <td align="center">Responsive Interfaces</td>
+      <td align="center">Dependency Injection</td>
+      <td align="center">AI Integration</td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/ismailr11104-max">
+  <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:ismail.r.abushnanb@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+
+</div>
