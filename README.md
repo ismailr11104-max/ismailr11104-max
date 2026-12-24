@@ -8,10 +8,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1000&color=30ADA2&center=true&vCenter=true&width=600&lines=Building+Scalable+Flutter+%26+Dart+Applications;Clean+Architecture+%7C+BLoC+%7C+Cubit;Supabase+%7C+Firebase+%7C+REST+APIs;Local+Caching+%26+Real-Time+Systems;Exploring+Flutter+%2B+AI+Integration" alt="Typing SVG" />
 </a>
 
-<br/><br/>
-
-
-</div>
 
 ---
 
