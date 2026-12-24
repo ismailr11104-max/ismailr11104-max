@@ -20,7 +20,7 @@ I love turning complex ideas into clean, maintainable, real-world software using
 
 </div>
 
-<div align="center">
+<div align="left">
   <table>
     <tr>
       <th align="center" width="250">🎯 Currently Focused On</th>
@@ -51,7 +51,7 @@ I love turning complex ideas into clean, maintainable, real-world software using
 
 ## 💻 Tech Stack & Architecture
 
-<div align="center">
+<div align="left">
 
 **Languages & Frameworks**  
 <img src="https://skillicons.dev/icons?i=dart,flutter" alt="Dart & Flutter" />
@@ -117,7 +117,7 @@ I love turning complex ideas into clean, maintainable, real-world software using
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<div align="left">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=ismailr11104-max&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=30ADA2&icon_color=30ADA2&text_color=c9d1d9" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismailr11104-max&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=30ADA2&text_color=c9d1d9" alt="Top Languages" />
 </div>
