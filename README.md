@@ -179,11 +179,10 @@ I love turning complex ideas into clean, maintainable, real-world software using
     <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=30ADA2" alt="Email" />
   </a>
   <!-- أضف رابط LinkedIn الخاص بك لاحقاً بإزالة علامات التعليق -->
-  <!--
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <a href="https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/ismail-flutter-dev/">
     <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=30ADA2" alt="LinkedIn" />
   </a>
-  -->
+ 
 </div>
 
 <br/>
