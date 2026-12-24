@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-<p align="center">
+<p align="left">
   I'm a passionate <b>Flutter Developer</b> focused on engineering modern, scalable, and high-performance mobile applications.<br/>
   I love turning complex ideas into clean, maintainable, real-world software using <b>Clean Architecture</b>, <b>BLoC/Cubit</b>, and robust backend integrations.
 </p>
