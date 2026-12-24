@@ -165,7 +165,6 @@
     <tr>
       <td align="center">Responsive UI / UX</td>
       <td align="center">Error Handling & Testing</td>
-      <td align="center">Modern Animations</td>
     </tr>
   </table>
 </div>
