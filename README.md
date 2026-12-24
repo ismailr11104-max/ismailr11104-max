@@ -10,11 +10,6 @@
 
 <br/><br/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ismailr11104-max&label=PROFILE+VIEWS&color=30ADA2&style=for-the-badge&labelColor=0d1117" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/ismailr11104-max?label=FOLLOWERS&style=for-the-badge&color=30ADA2&labelColor=0d1117" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/ismailr11104-max?label=TOTAL+STARS&style=for-the-badge&color=30ADA2&labelColor=0d1117" alt="Total Stars" />
-</p>
 
 </div>
 
